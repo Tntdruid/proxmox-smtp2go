@@ -1,0 +1,3 @@
+# The script runs on Linux: a CRLF shebang breaks it.
+* text=auto eol=lf
+*.png binary

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3440"/>
+      <stop offset="1" stop-color="#171c23"/>
+    </linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe6ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- server: three rack units -->
+  <g>
+    <rect x="72" y="196" width="236" height="64" rx="12" fill="#e57000"/>
+    <rect x="72" y="272" width="236" height="64" rx="12" fill="#e57000"/>
+    <rect x="72" y="348" width="236" height="64" rx="12" fill="#e57000"/>
+    <g fill="#1d232b">
+      <rect x="96" y="220" width="104" height="16" rx="8"/>
+      <rect x="96" y="296" width="104" height="16" rx="8"/>
+      <rect x="96" y="372" width="104" height="16" rx="8"/>
+    </g>
+    <g fill="#7CFC9A">
+      <circle cx="272" cy="228" r="10"/>
+      <circle cx="272" cy="304" r="10"/>
+      <circle cx="272" cy="380" r="10"/>
+    </g>
+  </g>
+
+  <!-- motion trail -->
+  <path d="M190 180 C 220 120, 270 100, 312 104" fill="none" stroke="#4fb3ff" stroke-width="14"
+        stroke-linecap="round" stroke-dasharray="2 30"/>
+
+  <!-- envelope flying up-right -->
+  <g transform="rotate(-14 372 150)">
+    <rect x="292" y="96" width="164" height="112" rx="14" fill="url(#env)"/>
+    <path d="M300 106 L374 160 L448 106" fill="none" stroke="#4fb3ff" stroke-width="14"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- arrow -->
+  <path d="M340 300 L440 300 M408 266 L442 300 L408 334" fill="none" stroke="#4fb3ff" stroke-width="22"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
